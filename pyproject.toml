@@ -12,7 +12,7 @@ requires-python = ">=3.11"
 dependencies = [
     "pyyaml>=6.0.3",
     "ruamel.yaml>=0.18.6",
-    "my-lib @ git+https://github.com/kimata/my-py-lib@2396a082d68e98ad807e06041293f5c364d100b6",
+    "my-lib @ git+https://github.com/kimata/my-py-lib@38d3d084f89a71e4758542ea0befc73e0bcadead",
     "patchright>=1.62.0",
     "selenium>=4.39.0",
     "undetected-chromedriver>=3.5.5",
