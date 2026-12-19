@@ -8,8 +8,11 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-12-12T14:34:20.667844488Z"
+exclude-newer = "2026-12-12T15:03:16.150799556Z"
 exclude-newer-span = "P1W"
+
+[manifest]
+constraints = [{ name = "nodeenv", specifier = ">=1.12.0" }]
 
 [[package]]
 name = "aenum"
